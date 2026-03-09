@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template.startup
+package com.github.wl2027.ideavideoplayer.startup
 
 import com.intellij.openapi.diagnostic.thisLogger
 import com.intellij.openapi.project.Project
